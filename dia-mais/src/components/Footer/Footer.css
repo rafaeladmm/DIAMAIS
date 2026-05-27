@@ -1,0 +1,34 @@
+.footer {
+  margin-top: 70px;
+  background: var(--primary);
+  color: white;
+  position: relative;
+}
+
+.footer-wave {
+  height: 70px;
+  background: var(--background);
+  border-bottom-left-radius: 50% 100%;
+  border-bottom-right-radius: 50% 100%;
+}
+
+.footer-content {
+  padding: 50px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer img {
+  width: 200px;
+}
+
+@media (max-width: 768px) {
+
+  .footer-content {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+
+}
