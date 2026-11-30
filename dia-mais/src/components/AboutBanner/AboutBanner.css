@@ -1,0 +1,46 @@
+.about-banner {
+  padding: 70px 0;
+}
+
+.banner-box {
+  background: #c8efe1;
+  padding: 35px 50px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.icon-circle {
+  min-width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: var(--secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-circle svg {
+  color: white;
+  font-size: 2rem;
+}
+
+.banner-box p {
+  color: var(--primary);
+  font-size: 1.15rem;
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+
+  .banner-box {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px;
+  }
+
+}

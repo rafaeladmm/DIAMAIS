@@ -1,0 +1,146 @@
+.records-page {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.page-header h1 {
+  color: #0D3B66;
+}
+
+.page-header p {
+  color: #6b7280;
+}
+
+.search-input {
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: white;
+}
+
+.records-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(280px, 1fr));
+
+  gap: 20px;
+}
+
+.record-card {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+
+  box-shadow:
+    0 10px 25px rgba(0,0,0,.05);
+}
+
+.record-card h3 {
+  color: #0D3B66;
+}
+
+.record-card p {
+  color: #6b7280;
+  margin: 10px 0;
+}
+
+.record-status {
+  display: inline-block;
+
+  background: #A8E6CF;
+
+  color: #0D3B66;
+
+  padding: 8px 14px;
+
+  border-radius: 20px;
+
+  margin-bottom: 15px;
+}
+
+.record-card button {
+  width: 100%;
+
+  border: none;
+
+  background: #25A18E;
+
+  color: white;
+
+  padding: 12px;
+
+  border-radius: 12px;
+
+  cursor: pointer;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0,0,0,.4);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 999;
+}
+
+.medical-modal {
+  width: 90%;
+  max-width: 900px;
+
+  background: white;
+
+  border-radius: 24px;
+
+  padding: 30px;
+
+  max-height: 85vh;
+
+  overflow-y: auto;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 25px;
+}
+
+.modal-header h2 {
+  color: #0D3B66;
+}
+
+.modal-header button {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.record-info {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 20px;
+}
+
+.record-info strong {
+  color: #0D3B66;
+}
+
+.record-info p {
+  margin-top: 6px;
+  color: #6b7280;
+}
+
+@media (max-width: 768px) {
+
+  .record-info {
+    grid-template-columns: 1fr;
+  }
+
+}

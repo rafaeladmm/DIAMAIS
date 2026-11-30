@@ -1,0 +1,260 @@
+.campaigns-page {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* HEADER */
+
+.page-header h1 {
+  color: #0D3B66;
+  font-size: 2.4rem;
+}
+
+.page-header p {
+  color: #6b7280;
+  margin-top: 8px;
+}
+
+/* ESTATÍSTICAS */
+
+.campaign-stats {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.campaign-stat-card {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow:
+    0 10px 25px rgba(0,0,0,.05);
+}
+
+.campaign-stat-card h3 {
+  color: #6b7280;
+  margin-bottom: 10px;
+}
+
+.campaign-stat-card span {
+  color: #0D3B66;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+/* FORM */
+
+.campaign-form-card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow:
+    0 10px 25px rgba(0,0,0,.05);
+}
+
+.campaign-form-card h2 {
+  color: #0D3B66;
+  margin-bottom: 20px;
+}
+
+.campaign-form-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.campaign-form-card input,
+.campaign-form-card textarea,
+.campaign-form-card select {
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.campaign-form-card textarea {
+  resize: none;
+  min-height: 120px;
+}
+
+/* BOTÃO CADASTRAR */
+
+.campaign-form-card button {
+  background: #25A18E;
+  color: white;
+  border: none;
+
+  padding: 15px 24px;
+
+  border-radius: 12px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: .3s;
+
+  width: auto;
+  align-self: flex-start;
+}
+
+.campaign-form-card button:hover {
+  opacity: .9;
+  transform: translateY(-2px);
+}
+
+/* GRID */
+
+.campaigns-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+
+.campaign-card {
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 10px 25px rgba(0,0,0,.05);
+
+  transition: .3s;
+}
+
+.campaign-card:hover {
+  transform: translateY(-4px);
+}
+
+.campaign-header {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 15px;
+}
+
+.campaign-date {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  color: #6b7280;
+  font-size: .9rem;
+}
+
+.campaign-card h3 {
+  color: #0D3B66;
+  margin-bottom: 12px;
+}
+
+.campaign-card p {
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+/* STATUS */
+
+.status {
+  display: inline-block;
+
+  padding: 8px 12px;
+
+  border-radius: 30px;
+
+  font-size: .85rem;
+  font-weight: 600;
+}
+
+.status.Ativa {
+  background: #A8E6CF;
+  color: #0D3B66;
+}
+
+.status.Encerrada {
+  background: #eeeeee;
+  color: #666;
+}
+
+/* BOTÕES DOS CARDS */
+
+.campaign-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.edit-btn,
+.close-btn {
+  width: auto !important;
+
+  flex: unset !important;
+
+  min-width: unset;
+
+  padding: 10px 14px;
+
+  border-radius: 10px;
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 6px;
+
+  font-size: .9rem;
+
+  cursor: pointer;
+
+  transition: .3s;
+}
+
+.edit-btn {
+  background: #0D3B66;
+  color: white;
+  border: none;
+}
+
+.close-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+}
+
+.edit-btn:hover,
+.close-btn:hover {
+  opacity: .9;
+  transform: translateY(-2px);
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 768px) {
+
+  .campaigns-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .campaign-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .edit-btn,
+  .close-btn {
+    width: auto;
+  }
+
+}
