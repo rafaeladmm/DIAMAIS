@@ -1,3 +1,4 @@
+
 import AttendancePage from '../components/AttendancePage/AttendancePage'
 
 function Atendimento() {
